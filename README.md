@@ -1,4 +1,4 @@
-# mysql-data-utils
+# MySQL Data Utilitiess
 
 A collection of MySQL stored functions for normalizing and cleaning common data types. Built for real ETL and data import work where source data arrives inconsistently formatted from spreadsheets, legacy databases, and third-party exports.
 
